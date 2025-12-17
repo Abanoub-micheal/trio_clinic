@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:trio_clinic/core/features/onboarding/onboarding_screen.dart';
+import 'package:trio_clinic/core/theme/light_theme.dart';
+import 'features/Auth/log_in/log_in_screen.dart';
+import 'features/onboarding/onboarding_screen.dart';
+import 'features/splash/splash_screen.dart';
 
 Future<void> main() async {
   await ScreenUtil.ensureScreenSize();
@@ -13,12 +16,18 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ScreenUtilInit(
-      designSize:Size(375, 812) ,
+      designSize: Size(375, 812),
       minTextAdapt: true,
       splitScreenMode: true,
       builder: (context, child) {
         return MaterialApp(
-          routes: {OnboardingScreen.routeName: (context) => OnboardingScreen()},
+          theme: lightTheme,
+          routes: {
+            SplashScreen.routeName: (context) => SplashScreen(),
+           OnboardingScreen.routeName: (context) => OnboardingScreen(),
+            LogInScreen.routeName:(context) => LogInScreen()
+
+          },
           initialRoute: OnboardingScreen.routeName,
           debugShowCheckedModeBanner: false,
         );
