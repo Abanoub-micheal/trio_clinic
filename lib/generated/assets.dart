@@ -74,6 +74,8 @@ class Assets {
   static const String fontsNotoSerifSemiCondensedThinItalic = 'assets/fonts/NotoSerif_SemiCondensed-ThinItalic.ttf';
   static const String fontsNotoSerifThin = 'assets/fonts/NotoSerif-Thin.ttf';
   static const String fontsNotoSerifThinItalic = 'assets/fonts/NotoSerif-ThinItalic.ttf';
+  static const String imagesFacebookIcon = 'assets/images/facebook_icon.svg';
+  static const String imagesGoogleIcon = 'assets/images/google_icon.svg';
   static const String imagesLogo = 'assets/images/logo.jpg';
   static const String imagesOnboarding1 = 'assets/images/onboarding1.jpg';
   static const String imagesOnboarding2 = 'assets/images/onboarding2.jpg';

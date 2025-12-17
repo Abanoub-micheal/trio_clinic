@@ -4,7 +4,6 @@ import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 import 'package:trio_clinic/core/app_sizes/app_sizes.dart';
 import 'package:trio_clinic/core/theme/app_colors.dart';
 import 'package:trio_clinic/core/widgets/custom_elevated_button.dart';
-import 'package:trio_clinic/features/Auth/log_in/log_in_screen.dart';
 import 'package:trio_clinic/features/onboarding/controller/onboarding_provider.dart';
 import 'package:trio_clinic/features/onboarding/widgets/two_button.dart';
 
@@ -70,7 +69,7 @@ class OnboardingScreen extends StatelessWidget {
                                   effect: WormEffect(
                                     spacing: 10,
                                     radius: 4.0,
-                                    dotWidth: 10,
+                                    dotWidth: AppSizes.w10,
                                     dotHeight: 10,
                                     strokeWidth: 1.5,
                                     dotColor: AppColors.greyColorLight.withAlpha(50),
@@ -78,19 +77,31 @@ class OnboardingScreen extends StatelessWidget {
                                   ),
                                 ),
                                 SizedBox(height: AppSizes.h44),
+                                // provider.currentIndex != 0
+                                //     ? TwoButton(
+                                //         onPrevious: () {
+                                //           provider.onPrevious();
+                                //         },
+                                //         onNext: () {
+                                //           provider.onNext(context);
+                                //        /// todo in database  onboardingView=true to don't come again in oboarding
+                                //         },
+                                //         isLastPage: provider.isLastPage,
+                                //       )
+                                //     : CustomElevatedButton(
+                                //         title: "Next",
+                                //         onPressed: () {
+                                //           provider.onNext(context);
+                                //         },
+                                //       ),
                                 provider.currentIndex != 0
                                     ? TwoButton(
                                         onPrevious: () {
                                           provider.onPrevious();
                                         },
                                         onNext: () {
-                                          if(provider.isLastPage){
-                                            Navigator.pushNamed(context,
-                                                LogInScreen.routeName);
-                                          }else{
-
-                                            provider.onNext(context);
-                                          }
+                                          provider.onNext(context);
+                                       /// todo in database  onboardingView=true to don't come again in oboarding
                                         },
                                         isLastPage: provider.isLastPage,
                                       )

@@ -5,9 +5,19 @@ class AppSizes{
 
 //   height
 
+  static final double h10 =10.h;
+  static final double h12 =12.h;
   static final double h15 =15.h;
+  static final double h20 =20.h;
+  static final double h30 =30.h;
+  static final double h40 =40.h;
   static final double h44 =44.h;
+  static final double h45 =45.h;
+  static final double h48 =48.h;
+  static final double h50 =50.h;
   static final double h54 =54.h;
+  static final double h56 =56.h;
+  static final double h80 =80.h;
   static final double h200 =200.h;
   static final double h364 =364.h;
 
@@ -15,13 +25,19 @@ class AppSizes{
 
 //   width
 
+  static final double w10 =10.w;
   static final double w16 =16.w;
+  static final double w20 =20.w;
   static final double w22 =22.w;
+  static final double w26 =26.w;
+  static final double w60 =60.w;
+  static final double w156 =156.w;
   static final double w200 =200.w;
 
 
 //radius
 
+  static final double r10 =10.r;
   static final double r25 =25.r;
 
 

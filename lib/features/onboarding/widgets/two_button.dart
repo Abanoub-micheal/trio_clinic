@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:trio_clinic/core/app_sizes/app_sizes.dart';
+import 'package:trio_clinic/core/widgets/custom_elevated_button.dart';
 import '../../../core/theme/app_colors.dart';
 
 typedef OnPressed = void Function()?;
@@ -16,14 +17,29 @@ class TwoButton extends StatelessWidget {
     return Row(
       children: [
         Expanded(
-          child: ElevatedButton(onPressed: onPrevious, child: Text("Previous")),
+          child: CustomElevatedButton(
+            onPressed: onPrevious,
+            title:"Previous",
+            outLinedBorder: true,
+          ),
         ),
-          SizedBox(width:AppSizes.w16,),
+        // Expanded(
+        //   child: ElevatedButton(onPressed: onPrevious, child: Text("Previous")),
+        // ),
+        SizedBox(width: AppSizes.w16),
+        // Expanded(
+        //
+        //   child: ElevatedButton(
+        //     style: ElevatedButton.styleFrom(backgroundColor: AppColors.primaryLight),
+        //     onPressed: onNext,
+        //     child: Text(isLastPage ? "Get Started" : "Next", style: Theme.of(context).textTheme.displayMedium),
+        //   ),
+        // ),
         Expanded(
-          child: ElevatedButton(
-            style: ElevatedButton.styleFrom(backgroundColor: AppColors.primaryLight),
+          child: CustomElevatedButton(
             onPressed: onNext,
-            child: Text(isLastPage ? "Get Started" : "Next", style: Theme.of(context).textTheme.displayMedium),
+            title: isLastPage ? "Get Started" : "Next",
+            outLinedBorder: false,
           ),
         ),
       ],
