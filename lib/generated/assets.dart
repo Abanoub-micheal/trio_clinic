@@ -77,6 +77,7 @@ class Assets {
   static const String imagesFacebookIcon = 'assets/images/facebook_icon.svg';
   static const String imagesGoogleIcon = 'assets/images/google_icon.svg';
   static const String imagesLogo = 'assets/images/logo.jpg';
+  static const String imagesNotificationIcon = 'assets/images/notification_icon.svg';
   static const String imagesOnboarding1 = 'assets/images/onboarding1.jpg';
   static const String imagesOnboarding2 = 'assets/images/onboarding2.jpg';
   static const String imagesOnboarding3 = 'assets/images/onboarding3.jpg';

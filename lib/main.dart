@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:trio_clinic/core/theme/light_theme.dart';
+import 'package:trio_clinic/features/main_layout/main_layout_screen.dart';
 import 'features/Auth/log_in/log_in_screen.dart';
 import 'features/Auth/register/register_screen.dart';
 import 'features/onboarding/onboarding_screen.dart';
@@ -28,9 +29,10 @@ class MyApp extends StatelessWidget {
            OnboardingScreen.routeName: (context) => OnboardingScreen(),
             LogInScreen.routeName:(context) => LogInScreen(),
             RegisterScreen.routeName:(context) => RegisterScreen(),
+            MainLayoutScreen.routeName:(context)=>MainLayoutScreen(),
 
           },
-          initialRoute:  LogInScreen.routeName,
+          initialRoute:  MainLayoutScreen.routeName,
           debugShowCheckedModeBanner: false,
         );
       },

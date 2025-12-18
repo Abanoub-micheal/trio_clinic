@@ -77,23 +77,7 @@ class OnboardingScreen extends StatelessWidget {
                                   ),
                                 ),
                                 SizedBox(height: AppSizes.h44),
-                                // provider.currentIndex != 0
-                                //     ? TwoButton(
-                                //         onPrevious: () {
-                                //           provider.onPrevious();
-                                //         },
-                                //         onNext: () {
-                                //           provider.onNext(context);
-                                //        /// todo in database  onboardingView=true to don't come again in oboarding
-                                //         },
-                                //         isLastPage: provider.isLastPage,
-                                //       )
-                                //     : CustomElevatedButton(
-                                //         title: "Next",
-                                //         onPressed: () {
-                                //           provider.onNext(context);
-                                //         },
-                                //       ),
+
                                 provider.currentIndex != 0
                                     ? TwoButton(
                                         onPrevious: () {

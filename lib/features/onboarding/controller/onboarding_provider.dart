@@ -30,7 +30,7 @@ class OnboardingProvider extends ChangeNotifier{
   }
   onNext(context){
     if(isLastPage){
-      Navigator.pushNamed(context,
+      Navigator.pushReplacementNamed(context,
           LogInScreen.routeName);
     }else{
 

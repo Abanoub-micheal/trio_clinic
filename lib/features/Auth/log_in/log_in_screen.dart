@@ -154,6 +154,7 @@ class LogInScreen extends StatelessWidget {
                           ),
                         ],
                       ),
+                      SizedBox(height: AppSizes.h30),
                     ],
                   ),
                 ),

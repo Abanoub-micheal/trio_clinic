@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:trio_clinic/core/theme/app_colors.dart';
-
 import '../app_sizes/app_sizes.dart';
 
 final lightTheme = ThemeData(
@@ -42,5 +41,19 @@ final lightTheme = ThemeData(
             color: Color(0xFFDADADA),
             width: 2
         ) ),
-  )
+  ),
+    bottomNavigationBarTheme: BottomNavigationBarThemeData(
+      selectedIconTheme:IconThemeData(
+        size: 24,
+      ) ,
+      type:BottomNavigationBarType.values.first,
+      selectedItemColor: AppColors.primaryLight,
+      unselectedItemColor:AppColors.greyColorLight.withAlpha(128),
+      showUnselectedLabels: false,
+
+
+
+),
+   splashColor: Colors.transparent,
+  highlightColor: Colors.grey.withAlpha(100)
 );

@@ -12,6 +12,7 @@ class CustomTextFormField extends StatefulWidget {
     required this.hintText,
     this.validator,
     this.obscureText = false,
+    this.keyboardType=TextInputType.text
   });
 
   final String title;
@@ -19,6 +20,7 @@ class CustomTextFormField extends StatefulWidget {
   final String hintText;
   final Validator validator;
   final bool obscureText;
+  final TextInputType keyboardType;
 
   @override
   State<CustomTextFormField> createState() => _CustomTextFormFieldState();
@@ -35,6 +37,7 @@ class _CustomTextFormFieldState extends State<CustomTextFormField> {
         Text(widget.title, style: Theme.of(context).textTheme.headlineSmall),
         SizedBox(height: AppSizes.h15),
         TextFormField(
+          keyboardType:widget.keyboardType,
           obscureText: widget.obscureText && isVisibility,
           controller: widget.controller,
           decoration: InputDecoration(
