@@ -4,15 +4,16 @@ import 'package:trio_clinic/core/app_sizes/app_sizes.dart';
 import 'package:trio_clinic/core/widgets/custom_text_form_field.dart';
 import 'package:trio_clinic/features/Auth/log_in/controller/log_in_controller.dart';
 import 'package:trio_clinic/features/Auth/log_in/widgets/icon_with_text_item.dart';
+import 'package:trio_clinic/features/main_layout/main_layout_screen.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/validation.dart';
-import '../../../generated/assets.dart';
+import '../../../gen/assets.gen.dart';
 import '../register/register_screen.dart';
 
 class LogInScreen extends StatelessWidget {
   static const String routeName = 'login';
 
-  LogInScreen({super.key});
+  const LogInScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -94,7 +95,7 @@ class LogInScreen extends StatelessWidget {
                         ),
                         onPressed: () {
                           if(controller.myKey.currentState?.validate()??false){
-
+                            Navigator.pushReplacementNamed(context, MainLayoutScreen.routeName);
 
                           /// todo login with email and password
                             ///todo if success  Navigation to home screen
@@ -122,7 +123,7 @@ class LogInScreen extends StatelessWidget {
                               onTap: () {
                                 /// todo login with google
                               },
-                              child: IconWithTextItem(imagePath: Assets.imagesGoogleIcon, text: "Google"),
+                              child: IconWithTextItem(imagePath: Assets.images.googleIcon, text: "Google"),
                             ),
                           ),
                           SizedBox(width: AppSizes.w16),
@@ -131,7 +132,7 @@ class LogInScreen extends StatelessWidget {
                               onTap: () {
                                 /// todo login with facebook
                               },
-                              child: IconWithTextItem(imagePath: Assets.imagesFacebookIcon, text: "Facebook"),
+                              child: IconWithTextItem(imagePath: Assets.images.facebookIcon, text: "Facebook"),
                             ),
                           ),
                         ],

@@ -8,6 +8,6 @@ class CustomSvgPicture extends StatelessWidget {
  final double height;
   @override
   Widget build(BuildContext context) {
-    return SvgPicture.asset(pathImage,height: height,width:width ,);
+    return SvgPicture.asset(pathImage,height: height,width:width );
   }
 }

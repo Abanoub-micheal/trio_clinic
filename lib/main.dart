@@ -6,8 +6,15 @@ import 'features/Auth/log_in/log_in_screen.dart';
 import 'features/Auth/register/register_screen.dart';
 import 'features/onboarding/onboarding_screen.dart';
 import 'features/splash/splash_screen.dart';
+import 'firebase_options.dart';
+import 'package:firebase_core/firebase_core.dart';
+
 
 Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Firebase.initializeApp(
+    options: DefaultFirebaseOptions.currentPlatform,
+  );
   await ScreenUtil.ensureScreenSize();
   runApp(MyApp());
 }
@@ -32,7 +39,7 @@ class MyApp extends StatelessWidget {
             MainLayoutScreen.routeName:(context)=>MainLayoutScreen(),
 
           },
-          initialRoute:  MainLayoutScreen.routeName,
+          initialRoute:  SplashScreen.routeName,
           debugShowCheckedModeBanner: false,
         );
       },

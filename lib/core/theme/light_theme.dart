@@ -10,11 +10,14 @@ final lightTheme = ThemeData(
   fontFamily: "NotoSerif",
   primaryColor: AppColors.primaryLight,
   textTheme: TextTheme(
-    titleLarge: TextStyle(fontWeight: FontWeight.w600, fontSize: 24, color: AppColors.blackColorLight),
-    headlineLarge: TextStyle(fontWeight: FontWeight.w700, fontSize: 20, color: AppColors.blackColorLight),
-    displaySmall:  TextStyle(fontWeight: FontWeight.w400, fontSize: 14, color: AppColors.greyColorLight),
-   headlineSmall:  TextStyle(fontWeight: FontWeight.w400, fontSize: 14, color: AppColors.blackColorLight),
-    displayMedium:  TextStyle(fontWeight: FontWeight.w600, fontSize: 16, color: AppColors.whiteColorLight),
+    titleLarge: TextStyle(fontWeight: FontWeight.w600, fontSize:AppSizes.sp24, color: AppColors.blackColorLight),
+    headlineLarge: TextStyle(fontWeight: FontWeight.w700, fontSize:AppSizes.sp20, color: AppColors.blackColorLight),
+    displayMedium:  TextStyle(fontWeight: FontWeight.w600, fontSize:AppSizes.sp16, color: AppColors.whiteColorLight),
+    displaySmall:  TextStyle(fontWeight: FontWeight.w400, fontSize:AppSizes.sp14, color: AppColors.greyColorLight),
+   headlineSmall:  TextStyle(fontWeight: FontWeight.w400, fontSize: AppSizes.sp14, color: AppColors.blackColorLight),
+    titleSmall: TextStyle(fontWeight: FontWeight.w600, fontSize: AppSizes.sp14, color: AppColors.blackColorLight),
+    bodySmall: TextStyle(fontWeight: FontWeight.w600, fontSize: AppSizes.sp13, color: AppColors.primaryLight),
+labelSmall:  TextStyle(fontWeight: FontWeight.w600, fontSize:AppSizes.sp10, color: Color(0xFF808E92)),
   ),
   inputDecorationTheme: InputDecorationThemeData(
     disabledBorder:OutlineInputBorder(

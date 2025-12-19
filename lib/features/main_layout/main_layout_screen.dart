@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:trio_clinic/core/app_sizes/app_sizes.dart';
 import 'package:trio_clinic/features/main_layout/controller/main_layout_provider.dart';
-import '../../core/theme/app_colors.dart';
+
 
 class MainLayoutScreen extends StatelessWidget {
   static const String routeName = 'main-layout';
