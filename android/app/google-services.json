@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "399769181972",
+    "project_id": "trio-app-f80c2",
+    "storage_bucket": "trio-app-f80c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399769181972:android:9a4c24dc5ff6f2e84d2c01",
+        "android_client_info": {
+          "package_name": "com.example.trio_clinic"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXPF4FPJ-_W3ID8xvbcxLJSsZcKzt1JXU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
